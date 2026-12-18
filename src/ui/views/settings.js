@@ -155,6 +155,7 @@ export async function show(el, params, { search }) {
         <li>Clearing site data or "Delete everything" removes it all. Keep a backup if it matters.</li>
       </ul>
       <p class="muted small">City data © GeoNames (CC BY 4.0). Map data © OpenStreetMap contributors (ODbL). Maps by Leaflet.</p>
+      <p class="muted small">Atlas is a personal open-source project, made in a personal capacity. It does not represent the views of any employer of its author, past or present.</p>
     </section>
   </div>`;
 

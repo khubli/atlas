@@ -122,6 +122,10 @@ tests and docs were written by [Claude Code](https://claude.com/claude-code), An
 coding agent, working from that direction. He tried each round on his own data and
 directed the fixes, and every commit credits Claude as co-author.
 
+## Disclaimer
+
+This is a personal project by Krishna Tej Hubli, built in his own time on his own infrastructure. The views in it are his own, expressed in a personal capacity, and do not represent the views of any employer of his, past or present, or of any organisation he is associated with. It contains no code, data or confidential information from any employer or client, and it is not professional, legal or financial advice.
+
 ## License
 
 [MIT](LICENSE) © 2026 Krishna Tej Hubli.
